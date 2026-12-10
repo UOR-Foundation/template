@@ -2,6 +2,7 @@
 
 ![UOR Foundation Repository Template: technology-neutral repository governance](docs/assets/template-banner.svg)
 
+[![Candidate qualification](https://github.com/UOR-Foundation/template/actions/workflows/neutral-template.yml/badge.svg?branch=feat%2F121-neutral-root&event=pull_request)](https://github.com/UOR-Foundation/template/pull/122)
 [![Architecture and delivery](https://img.shields.io/badge/architecture-proposed-blue)](https://github.com/UOR-Foundation/template/issues/121)
 
 Every Foundation project needs a reliable way to establish ownership, explain its
@@ -33,8 +34,9 @@ evidence is needed without installing a Foundation consumer or Qortara.
 
 This is a document-first evaluation path, not an assertion that a new neutral
 repository can already be created from the GitHub **Use this template** button.
-The default branch has not yet adopted this candidate. Do not copy producer-specific records into a new repository or
-adopt this candidate as an approved release.
+The default branch has not yet adopted this candidate. Do not copy
+producer-specific records into a new repository or adopt this candidate
+as an approved release.
 
 ### Try the neutral seed locally
 
@@ -99,7 +101,9 @@ The producer workflow tests root hygiene, the neutral baseline and committed
 seed export. Template qualification and release are independent of every
 consuming repository. The seed workflow does not replace a recipient's own
 required product or governance checks. The proposed workflow is not yet an
-effective required status on the default branch.
+effective required status on the default branch. The qualification badge
+refers to the candidate branch, not an approved release or effective
+branch protection.
 
 Read the [qualification record](docs/neutral-template-qualification.md) for
 current evidence and outstanding gates. The [active campaign](https://github.com/UOR-Foundation/template/issues/121)
@@ -118,14 +122,16 @@ tracks the transition, authority and delivery.
 | [MAINTAINERS.md](MAINTAINERS.md) | Descriptive ownership and contribution evidence |
 
 The producer retains its own records. Recipient governance must be established
-for the recipient repository, not inferred from copied files.
+for the recipient repository, not inferred from copied files. Historical
+repository documentation is preserved at its
+[original revision](https://github.com/UOR-Foundation/template/blob/7bac617a78a1f8cf8a855409400baa0d76dd3f7d/README.md).
 
 ## Contributing and security
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 and the [repository instructions](AGENTS.md) before proposing changes.
-Proposed producer instructions here require successor admission. Do not disclose vulnerability details
-in public issues; see [SECURITY.md](SECURITY.md).
+Proposed producer instructions here require successor admission. Do not
+disclose vulnerability details in public issues; see [SECURITY.md](SECURITY.md).
 
 ## License
 

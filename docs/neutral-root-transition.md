@@ -78,3 +78,19 @@ Governance and maintainer records reference the actual #114 decision,
 preserve historical review scope, and do not require consumer review or
 product qualification. The earlier exact maintainer-directory proposal is
 retained in Git; the successor clarifies its descriptive nature and scope.
+
+## Final review preparation
+
+The first hosted candidate run at 1fbf85b2 completed successfully
+([GitHub Actions job](https://github.com/UOR-Foundation/template/actions/runs/48648369878/job/149516674820));
+all eight reported steps succeeded, including actual seed export and
+producer root qualification. This result applies to that head only.
+
+Before independent review, reconcile inherited Foundation security policy
+in the reusable seed as well as the producer, add a candidate-scoped
+qualification badge and restore a neutral historical documentation link.
+Badge rendering and exact-head Gold presentation remain subject to actual
+editorial acceptance. This modifies one seed file, so prior seed tree
+qualification must not be represented as successor exact-tree evidence;
+the existing provider suite must execute on the successor.
+No downstream project or external skill installation is required by CI.
