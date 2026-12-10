@@ -12,3 +12,10 @@ request the authorized owner's resolution. Record NOT_ESTABLISHED owner policy
 as an open owner action and continue only work that does not depend on it.
 Claude instructions are guidance, not a substitute for runtime enforcement.
 <!-- END QORTARA GOVERNANCE -->
+
+## Optional connected integration
+
+Consult the [Qortara plugin and connection guide](https://github.com/MythologIQ-Labs-LLC/qortara-logic-plugin)
+when an approved plugin is available. Follow the portable or qualified native
+path in [AGENTS.md](AGENTS.md) otherwise. Installation and authentication
+require operator authorization. The managed routing above remains in force.

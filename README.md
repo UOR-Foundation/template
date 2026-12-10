@@ -12,7 +12,7 @@ requirements should not force projects to use the same language or build system.
 The proposed canonical template is a technology-neutral starting point for
 repository governance, documentation, security and verification. Projects add
 their own product code and relevant technical checks. This branch contains the
-first neutral seed candidate; it is not yet an accepted or published successor.
+proposed neutral producer and seed; it is not an accepted or published successor.
 
 ## Contents
 
@@ -98,10 +98,10 @@ unavailable required verifier blocks the affected operation.
 
 ## Qualification
 
-The current main branch's check is the existing Prism technical gate.
-Its badge does not certify the neutral candidate or Foundation-wide compliance.
-The seed includes a candidate lightweight repository-baseline workflow; it is
-not a replacement for product-specific or required governance checks.
+The legacy main branch's check remains the existing Prism technical gate.
+Its badge does not certify this candidate or Foundation-wide compliance.
+The producer workflow tests root hygiene, the neutral baseline and committed
+seed export. The seed workflow does not replace required product or governance checks.
 
 Read the [qualification record](docs/neutral-template-qualification.md) for
 current evidence and outstanding gates. The [active campaign](https://github.com/UOR-Foundation/template/issues/121)
@@ -115,24 +115,28 @@ tracks the transition, authority and delivery.
 | [docs/architecture/](docs/architecture/) | Proposed architecture and dependency boundaries |
 | [GOVERNANCE.md](GOVERNANCE.md) | Producer governance and accepted decision references |
 | [SECURITY.md](SECURITY.md) | Producer security policy and unresolved local arrangements |
-| [app/](app/), [model/](model/), [features/](features/) | Existing Prism technical contract and example |
-| [CONFORMANCE.md](CONFORMANCE.md) | Existing generated conformance evidence |
+| [tests/neutral-template/](tests/neutral-template/) | Producer-only regression and bootstrap tests |
+| [VERIFICATION.md](VERIFICATION.md) | Producer qualification map |
+| [MAINTAINERS.md](MAINTAINERS.md) | Descriptive ownership and contribution evidence |
 
 The producer retains its own records. Recipient governance must be established
 for the recipient repository, not inferred from copied files.
 
 ## Existing Prism consumers
 
-The current Contract 2 technical files remain unchanged in this candidate.
+This final-shape candidate omits the old Contract 2 application and technical
+contract from its root. Original bytes and history remain at their immutable
+source revisions; the default branch is unchanged.
 The [historical README at the exact baseline](https://github.com/UOR-Foundation/template/blob/7bac617a78a1f8cf8a855409400baa0d76dd3f7d/README.md)
 preserves the original Prism application instructions, contract checker example,
 command descriptions and technical layout. Refer also to
-[TEMPLATE-CONTRACT.md](TEMPLATE-CONTRACT.md),
-[VERIFICATION.md](VERIFICATION.md) and
-[TEMPLATE-VERIFICATION.md](TEMPLATE-VERIFICATION.md).
+[legacy contract](https://github.com/UOR-Foundation/template/blob/7bac617a78a1f8cf8a855409400baa0d76dd3f7d/TEMPLATE-CONTRACT.md),
+[legacy verification](https://github.com/UOR-Foundation/template/blob/7bac617a78a1f8cf8a855409400baa0d76dd3f7d/VERIFICATION.md) and
+[transfer record](docs/legacy-starter-transfer.md).
 
 No technical starter relocation, lock update, SDK repin or consumer migration
-is authorized by this README. The current release-source discrepancy is
+is authorized by this README. Do not merge this branch until the legacy
+starter and effective replacement gate are accepted. The current release-source discrepancy is
 tracked in [#118](https://github.com/UOR-Foundation/template/pull/118) and
 [#121](https://github.com/UOR-Foundation/template/issues/121). Do not treat a
 mutable latest-version command as evidence of an admitted release.
@@ -141,8 +145,9 @@ mutable latest-version command as evidence of an admitted release.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 and the [repository instructions](AGENTS.md) before proposing changes.
-The existing technical instructions remain in force at the producer root until
-their authorized successor is admitted. Do not disclose vulnerability details
+Accepted legacy technical instructions remain in force for the existing
+main and historical consumers. Proposed producer instructions here require
+successor admission. Do not disclose vulnerability details
 in public issues; see [SECURITY.md](SECURITY.md).
 
 ## License

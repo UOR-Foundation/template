@@ -1,0 +1,44 @@
+# Maintainer directory
+
+Repository: [UOR-Foundation/template](https://github.com/UOR-Foundation/template).
+
+Contribution evidence checked on 2026-11-24; authority evidence reconciled on
+2026-12-10. This directory reports existing decisions and contribution receipts;
+it does not appoint owners or maintainers or grant approval authority.
+
+## Current authority status
+
+The [authenticated owner decision in #114](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7420116164) records:
+
+| Scope | Recorded identity |
+| --- | --- |
+| Accountable Template owner and amendment authority | @afflom |
+| Prism/Template technical review under existing rules | @humuhumu33 |
+
+No local exception to Foundation review requirements was requested. Other
+appointments and scopes are not established by this directory.
+
+As of 2026-12-10, `main` has no `.github/CODEOWNERS` file. The proposed
+`* @afflom` routing in [#116](https://github.com/UOR-Foundation/template/pull/116)
+was [approved at the exact reviewed head](https://github.com/UOR-Foundation/template/pull/116#pullrequestreview-6194332334), with its draft admission boundary retained. It is not yet effective on `main`.
+The operative governance record, native qualification and separate AGENTS.md
+lock reconciliation remain tracked in [#114](https://github.com/UOR-Foundation/template/issues/114).
+This directory is descriptive evidence, not a substitute for those controls.
+
+## Verified accepted contributors
+
+This is a bounded sample of non-bot merged pull requests, not a full census.
+
+| GitHub identity | Accepted work | Evidence |
+| --- | --- | --- |
+| @humuhumu33 | Prism Code self-check CI | [Merged PR #115](https://github.com/UOR-Foundation/template/pull/115) |
+| @afflom | Acceptance cold-proof job time budget | [Merged PR #109](https://github.com/UOR-Foundation/template/pull/109) |
+| @Knapp-Kevin | README reader-navigation update | [Merged PR #107](https://github.com/UOR-Foundation/template/pull/107) |
+
+## Maintenance and role safeguards
+
+Future owner/maintainer appointments need authenticated decisions and
+explicit scopes. Discord account identities are not inferred from GitHub
+logins and must be verified privately before role assignment. This file
+does not change the template contract, locked files, implementation,
+CI checks or repository settings.

@@ -1,14 +1,6 @@
-# Build output.
-**/.prism/
-**/.lexlean/
-**/.lake/
-
-# Editor and OS noise.
+# Operating system and editor artifacts
 .DS_Store
 *.swp
 *~
 .idea/
-.vscode/
-
-# What prism-code records about the last check and build, per machine.
-**/session.json
+# Add project-owned build outputs and local secret-file patterns as applicable.
