@@ -47,3 +47,18 @@ path; establish owner acceptance, private reporting, tier-required controls,
 trusted checks and exact revision evidence. Verify distinct consumer product
 checks remain independent. No protected merge, release or downstream migration
 is inferred from a candidate file or green local test.
+
+## Legacy release independence
+
+During migration the current root-enumerating PrismPM packager must not
+consume the neutral producer tree. Its actual selection predicate admits
+the nested seed and producer records. The technical owner must establish
+a separately admitted legacy source identity (or qualified technical
+starter source) before any repin, independently of neutral template
+delivery. A fixed legacy commit is a transition option only after its
+merits and release eligibility are resolved. Never infer source eligibility
+from an existing npm bundle or approve a merge solely to legitimize it.
+
+The neutral seed's exact committed tree now has local Git bootstrap
+evidence. Native GitHub creation and recipient authority remain distinct
+acceptance decisions. See the [qualification record](../neutral-template-qualification.md).

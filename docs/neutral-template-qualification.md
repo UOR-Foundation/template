@@ -150,3 +150,55 @@ step must execute against the actual committed seed before admission.
 Native provider creation, external links, authentic recipient governance,
 trusted workflow ownership, actual Qortara qualification where mandatory
 and consumer-specific checks remain separate acceptance gates.
+
+## Exact committed seed qualification
+
+The earlier fixture-only export limitation has been reduced. Source readback
+of candidate `adb14fa66e60c35ee29f2e7962298fff4d537bd8` was reconstructed in a local
+Git repository. All 18 seed blobs, including both preserved license notices,
+and both producer test blobs matched the remote subtrees exactly:
+
+- seed tree: `58073344a1da3c3422a87ca285fd29e5cbca9b0a`
+- tests/neutral-template tree: `78e64677304fbf2970106c1a4545fb22d1dd47a9`
+
+The parent commit is synthetic, not the upstream commit; direct checkout
+still fails DNS resolution. Git 2.47.3 and Python 3.13.5 replayed the exact
+test tree: baseline 24/24 and actual seed bootstrap/export 2/2 pass.
+The README's new scratch-export command was executed against the same
+reconstructed tree: 18 files at a fresh Git root, no producer journals.
+
+Two independent local technology fixtures (Python and C) used this exact
+seed, initialized Git, exercised initial and docs-only baseline checks,
+ran native product tests, detected a planted product defect through those
+native tests while hygiene continued to pass, and restored the product
+successfully. Both trials passed. These are synthetic product repositories,
+not actual UOR Foundation consumers or independently observed agent
+behavior; no hosted gate, native Qortara or release acceptance is claimed.
+The baseline ran with a restricted PATH containing neither Qortara nor
+prism-code.
+
+Evidence archive SHA256:
+`86670440571b0d66685f8daf8aaf36b15822854989250c3e0221ddd7f95023d5`.
+Six internal checksums verified. Archive supplied separately to the owner.
+
+## Legacy packaging incompatibility
+
+PrismPM main `25c5b38fbccf1d5461fd164ff6ce100b85f31d9d`,
+packager blob `3ff595fc5df723f351a9b9ccedf66a7c94cc3584`,
+enumerates all tracked root paths except those beginning with .github/.
+Applying that exact selection predicate to the actual GitHub tree inventory
+selects 58 paths at Template main, 58 at #118, and 83 at the qualified
+candidate. The candidate adds 25 selected paths, including all 18 neutral
+seed files, nested seed CI/PR configuration, producer documentation and
+two producer tests. Five existing selected files also change. This is a
+source/path-selection result, not a full BLAKE3 repack execution.
+The currently pinned PrismPM index still names unmerged #118, 58 files.
+
+Do not repin Prism applications to the neutral producer tree. Preserve
+the legacy technical contract and existing release provenance, and require
+an owner-accepted independently qualified technical source before changing
+canonical main's distribution role. The existing immutable-checkout
+packager interface can select an explicit admitted legacy commit during
+transition; it does not itself establish release eligibility. C1 disposition,
+source admission and technical starter custody remain separate necessary
+work. No consumer modification, repin or publication is performed here.

@@ -39,6 +39,31 @@ The current default branch still contains the legacy Prism contract and
 application. Do not copy producer-specific records into a new repository or
 adopt this candidate as an approved release.
 
+### Try the neutral seed locally
+
+From an inspected local checkout of the candidate revision, run the following
+in a POSIX shell with Git and tar. Use only a verified seed tree; this is a
+scratch evaluation, not a release installation or approval.
+
+```bash
+set -eu
+revision=$(git --no-replace-objects rev-parse --verify 'HEAD^{commit}')
+scratch=$(mktemp -d)
+mkdir "$scratch/repository"
+git --no-replace-objects archive --format=tar "$revision:seed" > "$scratch/seed.tar"
+tar -xf "$scratch/seed.tar" -C "$scratch/repository"
+git -C "$scratch/repository" init -q -b main
+git -C "$scratch/repository" status --short
+printf 'Scratch repository: %s\n' "$scratch/repository"
+```
+
+Success means the scratch repository contains the neutral documents and
+workflow at its root, without copied producer ownership or journal history.
+The files are uncommitted. Inspect the generated repository and follow its
+README before establishing actual owner authority and provider checks.
+Remove the scratch directory when finished. No consumer compiler, plugin,
+MCP connection or Qortara runtime is required for this evaluation.
+
 For maintainers evaluating distribution, see the [architecture proposal](docs/architecture/neutral-template.md)
 and [qualification record](docs/neutral-template-qualification.md).
 
