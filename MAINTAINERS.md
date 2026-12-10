@@ -8,11 +8,14 @@ it does not appoint owners or maintainers or grant approval authority.
 
 ## Current authority status
 
-The [authenticated owner decision in #114](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7420116164) records:
+The [original owner decision in #114](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7420116164)
+and [Kevin's subsequent co-owner designation](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7602375953)
+record the following repository-local roles:
 
 | Scope | Recorded identity |
 | --- | --- |
 | Accountable Template owner and amendment authority | @afflom |
+| Template co-owner and shared amendment authority (stated designation; proposed recognition, repository admin verified) | @Knapp-Kevin |
 | Template technical review under existing rules (see original recorded scope) | @humuhumu33 |
 
 No local exception to Foundation review requirements was requested. Other
@@ -21,8 +24,9 @@ appointments and scopes are not established by this directory.
 At the pre-transition baseline (`7bac617a`), `main` had no `.github/CODEOWNERS` file.
 The `* @afflom` routing in [#116](https://github.com/UOR-Foundation/template/pull/116)
 was [approved at the exact reviewed head](https://github.com/UOR-Foundation/template/pull/116#pullrequestreview-6194332334).
-The original CODEOWNERS comment is retained with that approved blob as historical
-proposal context; #114 records the owner decision. Verify effective routing
+The original approved CODEOWNERS blob is preserved in Git. The successor
+proposes `* @afflom @Knapp-Kevin` for shared repository-local routing under
+#114, without requiring additional approving reviews. Verify effective routing
 and provider enforcement at the actual admitted revision.
 The operative governance record, native qualification and separate AGENTS.md
 lock reconciliation remain tracked in [#114](https://github.com/UOR-Foundation/template/issues/114).

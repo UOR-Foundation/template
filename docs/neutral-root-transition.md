@@ -10,10 +10,11 @@ No change to consumer contracts, provider rules or publication authority.
 
 Foundation v2.2 blob cfac812c5f80fbbd85f78613038b0d0dc8c7f284 sections 6.1,
 6.2 and 8 require Tier 1 core files, CODEOWNERS, CI and version/release
-records. The transition retains the exact owner-approved #116 CODEOWNERS blob 67827bf8.
-The revised MAINTAINERS.md blob `20ef5b7500941a72e525e40b7ac3c30abc3f4e12` is descriptive and reflects
-the authenticated #114 owner decision; neither inclusion nor a successful test
-establishes effective provider enforcement. Foundation's zero approving-review baseline remains
+records. At the independently accepted `8b7ac664` checkpoint, the exact
+owner-approved #116 CODEOWNERS blob 67827bf8 and MAINTAINERS.md blob
+`20ef5b7500941a72e525e40b7ac3c30abc3f4e12` were retained. The subsequent
+co-owner designation in #114 proposes shared routing and descriptive records.
+Neither inclusion nor a successful test establishes effective provider enforcement. Foundation's zero approving-review baseline remains
 unchanged; accountable owner decisions on protected work remain separate.
 The producer and seed have different identity and evidence boundaries.
 

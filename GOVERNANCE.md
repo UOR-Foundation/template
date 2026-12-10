@@ -5,23 +5,30 @@ and accepted repository-specific decisions establish obligations and authority.
 
 ## Roles
 
-The [authenticated owner decision](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7420116164)
+The [original owner decision](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7420116164)
 records @afflom as accountable Template owner and amendment authority, and
-@humuhumu33 for Template technical review under existing rules. See the linked
-decision for the original scope; this summary does not expand it.
-This document records that decision; it grants no new role or exception.
+@humuhumu33 for Template technical review under existing rules.
+The [subsequent co-owner designation](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7602375953)
+records @Knapp-Kevin's stated existing co-ownership and direction to recognize
+shared repository-local amendment and delivery authority. His repository
+administrator permission is verified; organization owner membership has not
+been independently verified. The proposed repository-local owner roster is
+@afflom and @Knapp-Kevin, with no additional mandatory approval threshold.
+This document does not confer GitHub organization privileges or independently
+authenticate authority. Resolve actual conflicts under existing Foundation rules.
 
 ## Decisions
 
 Use the existing Foundation review and change-control process. The
 [CODEOWNERS proposal #116](https://github.com/UOR-Foundation/template/pull/116)
-records the approved routing and its separate admission history. Current provider
+records the original approved routing and its separate admission history. The
+co-owner routing is proposed under the later #114 designation. Current provider
 enforcement must be verified; a successful technical check is not approval.
 
 ## Amendments
 
-The accountable owner must accept policy amendments and any applicable
-exceptions. Consult the authenticated exact-revision admission and amendment
+An authorized accountable owner must accept policy amendments and any applicable
+exceptions; no new joint-approval requirement is introduced. Consult the authenticated exact-revision admission and amendment
 decisions in [#121](https://github.com/UOR-Foundation/template/issues/121).
 The historical instruction-lock action requires a separate authorized disposition;
 consult the recorded action and its actual runtime status. Historical product contracts do not
