@@ -20,3 +20,5 @@ jobs:
           persist-credentials: false
       - name: Run local fixture regressions
         run: python3 tests/neutral-template/test_baseline.py
+      - name: Qualify committed seed export and initial repository
+        run: python3 tests/neutral-template/test_seed.py

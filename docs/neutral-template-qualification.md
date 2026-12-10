@@ -126,3 +126,27 @@ Portable instructions now specify local Git discovery, actual issue/PR
 classification and an evidence record; no alternate journal format or
 engine is introduced. The PR template is a human/agent workflow aid,
 not an approval or mandatory evidence authenticity mechanism.
+
+## Committed seed export qualification
+
+The producer-only regression now exports the exact committed seed tree using
+Git, refuses producer-only paths and unsafe archive entries, compares the
+exported file inventory and bytes to the committed regular blobs, checks
+seed-local documentation destinations, and initializes a temporary recipient
+Git repository. It exercises both the initial push and a subsequent docs
+change using the seed baseline. It does not run a consumer's product code.
+
+The test implementation (blob 64d0fc889fe2571e64f902814b59f36b11b17d31)
+passed both tests on a local Git fixture. Planted producer journal,
+export-ignore omission, symlink, escaping local link and copied named
+authority were refused; a tree-object export-subst fixture preserved the
+original bytes (no commit substitution context). This fixture validates the
+test mechanism, not a full upstream checkout. The actual candidate's
+18 seed blobs were independently inspected through GitHub: all regular,
+17 local Markdown links resolved inside the seed, no named producer
+authority or known producer journal/lock paths found. The new producer CI
+step must execute against the actual committed seed before admission.
+
+Native provider creation, external links, authentic recipient governance,
+trusted workflow ownership, actual Qortara qualification where mandatory
+and consumer-specific checks remain separate acceptance gates.
