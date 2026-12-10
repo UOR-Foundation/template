@@ -1,3 +1,5 @@
+> **Current scope:** Template admission is independent of all downstream repositories. Prior references below to consumer qualification, technical starter custody or downstream release as Template gates are superseded. They are historical receipts and separate consumer obligations. The remaining gates are repository-local governance, generic seed/producer qualification, effective provider controls, Gold README and health acceptance.
+
 # Neutral template qualification
 
 > **Final-root candidate:** see [transition qualification](neutral-root-transition.md). Prior implementation-branch receipts below are historical and remain preserved; the current candidate removes legacy technical files from its root only.

@@ -12,22 +12,22 @@ verification map, not the recipient's accepted map in
 | Governance and architecture | Qualified Qortara native checks per AGENTS.md | Repository-bound required evidence; unavailable is NOT_RUN |
 | Source and review authority | Foundation policy, accountable owner and effective GitHub controls | Actual accepted source and required check state |
 | README acceptance | README Architect Gold profile | Verified assets, navigation, first success, rendering and editorial acceptance |
-| Legacy compatibility | Separate starter and existing native consumer qualification | Admitted source, historical pins, service continuity and rollback |
 
 Use Git, Bash and Python 3 for producer-only tests from the repository root.
-No Prism, LexLean or consumer runtime is required by neutral qualification.
+No downstream repository or product technology is required by neutral qualification.
 Review source before executing tests. The seed's hygiene check does not
 attest product correctness or policy authority.
 
-## Required transition holds
+## Independent admission
 
-The default branch requires the legacy Prism check. Do not replace or bypass
-that check until accepted independent technical starter custody, release
-containment, source-bound replacement qualification and effective provider
-enforcement have been verified. This isolated candidate does not change rules.
+Qualify this repository and its reusable seed using local fixtures and actual
+provider evidence. Do not require any downstream project's qualification,
+release, migration, consent or availability. Establish an authorized, effective
+replacement for the obsolete product-specific required status before admission;
+verify applicable Foundation controls, source identity and repository-local
+lock/authority reconciliation. No bypass is authorized.
 
-Historical [technical verification](https://github.com/UOR-Foundation/template/blob/7bac617a78a1f8cf8a855409400baa0d76dd3f7d/VERIFICATION.md)
-and original lock action remain preserved. No historical consumer pin or
-acceptance obligation is changed. See [qualification](docs/neutral-template-qualification.md),
-[legacy transfer](docs/legacy-starter-transfer.md) and
-[transition holds](docs/neutral-root-transition.md).
+See [qualification](docs/neutral-template-qualification.md) and
+[transition holds](docs/neutral-root-transition.md). Historical source and
+legacy obligations remain preserved in their original records; they do not
+constitute a neutral Template qualification gate.

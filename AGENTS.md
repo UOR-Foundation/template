@@ -87,16 +87,15 @@ A modified workflow cannot approve its own weakening. Check its accepted
 source, actual required status and applicable reviewer authority before
 protected admission.
 
-## Producer-specific qualification and transition hold
+## Producer-specific qualification
 
 This repository maintains the neutral seed and producer tests. Use the
-[producer verification map](VERIFICATION.md), not consumer product tools.
-The transition changes the historical locked instructions and removes the
-legacy technical contract from this candidate root. It is not an accepted
-amendment. Preserve historical lock and instruction bytes at their original
-revision; retain the open owner action until the accountable owner and
-qualified verifier admit the successor. See [transition record](docs/neutral-root-transition.md).
-Do not merge, publish or repin while the recorded transition holds remain open.
+[producer verification map](VERIFICATION.md). No downstream repository,
+product, build, test, package, release, migration or approval is a prerequisite
+for Template qualification or release. Preserve applicable Foundation policy,
+repository-local authority and required checks. Changes to existing provider
+protection and locked instructions require authorized admission, not a bypass.
+See the [transition record](docs/neutral-root-transition.md).
 
 The existing managed routing below is retained verbatim. Its required native
 lifecycle checks are not waived by the portable path. A qualified authorized

@@ -8,8 +8,8 @@ an accepted design or authority grant.
 | --- | --- | --- | --- |
 | Neutral template and distribution boundary | [Architecture proposal](architecture/neutral-template.md) | PROPOSED, pending acceptance | @afflom (recorded in #114) |
 
-Coverage of existing technical architecture remains NOT_ESTABLISHED until
-scoped owner records are accepted. See
+The neutral producer and seed are the only active architecture scope.
+Historical consumer-specific architecture is not part of this register. See
 [#114](https://github.com/UOR-Foundation/template/issues/114) and
 [#121](https://github.com/UOR-Foundation/template/issues/121).
 

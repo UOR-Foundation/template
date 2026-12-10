@@ -23,25 +23,24 @@ The new producer workflow reuses seed hygiene and tests at the actual
 tested revision; hosted execution and effective enforcement are NOT_RUN.
 No replacement required status has been configured.
 
-## Admission sequence
+## Independent admission sequence
 
-1. Resolve #118 technical merits and release containment; admit independent
-   Prism starter custody and qualify the actual package and consumer service
-   boundaries. See [legacy transfer](legacy-starter-transfer.md).
-2. Resolve accountable owner, security, external lock and license actions.
-   Obtain accepted neutral producer/seed scope and independent exact-source
-   review. Keep all historical receipts.
-3. Qualify candidate provider CI and authenticated workflow ownership;
+1. Resolve repository-local accountable owner, security, external lock and
+   license actions. Preserve historical receipts.
+2. Qualify candidate provider CI and authenticated workflow ownership;
    correct stale classic context and establish effective replacement status
-   without an assurance gap. Do not remove current protection prematurely.
-4. Complete Gold README editorial acceptance, recipient onboarding and
-   actual consumer qualification, and successor health assessment.
-5. Only then merge an authorized exact head, verify actual main and
-   effective settings, release with accepted version and rollback path.
+   without an assurance gap. Do not bypass current protection.
+3. Complete Gold README editorial acceptance, generic recipient onboarding,
+   independent review and successor repository health assessment.
+4. Merge an authorized exact head, verify actual main and effective settings,
+   then release with accepted version and rollback path.
 
-A green local gate is not a release or owner decision. No consumer
-compiler is required by the neutral base. No automatic consumer migration
-is authorized.
+No downstream repository, product qualification, release, migration,
+approval or availability is a prerequisite for neutral Template admission.
+Historical release containment and service continuity remain separate
+obligations of their owning repositories. Preserve historical pins and
+do not mutate downstream systems. Replace the obsolete provider check
+through authorized settings transition independently of downstream delivery.
 
 ## Local producer qualification
 
