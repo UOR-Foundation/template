@@ -1,8 +1,12 @@
-This repository is licensed under either of
+The reusable seed material from UOR-Foundation/template is licensed under either of
 
 - Apache License, Version 2.0 (LICENSE-APACHE)
 - MIT License (LICENSE-MIT)
 
 at your option. SPDX-License-Identifier: MIT OR Apache-2.0
 
-GOVERNANCE.md 13 makes MIT the default across Foundation repositories; offering Apache-2.0 beside it is the exception this file documents.
+The recipient repository must establish its product license through its own
+authorized governance. Foundation policy defaults to MIT; exceptions require
+owner approval and documentation. See the Foundation Governance Framework,
+Section 13. This seed preserves existing redistribution grants and notices;
+copying it is not an authenticated license decision for new product code.

@@ -73,3 +73,30 @@ Python is a producer test tool, not a mandatory consumer runtime.
 The fixtures contain synthetic documents. GitHub Actions execution, provider
 policy, protected merge behavior, native product checks and actual consumer
 onboarding are not qualified by this result.
+
+## Author-side local README presentation
+
+The exact README blob `fb602467eaccdfba5c6831f551cbb3ac44741d7f` and candidate
+banner blob `238d184605bb03dd067e1d6222812b92bbd9a860` were reconstructed
+and verified locally. A local Markdown-to-HTML preview was rendered and its
+opening visually inspected in Chromium at 1280 and 390 CSS pixels. The
+actual banner was rasterized from the verified SVG for the offline preview;
+remote badges were replaced by labeled placeholders. All eight TOC links
+resolved, the banner loaded with descriptive alt text, and neither viewport
+had page-wide horizontal overflow. Secondary banner text becomes small on
+phone widths; the actual H1 and introductory text retain the same meaning.
+This is author-side presentation evidence, not GitHub-rendered visual
+acceptance, external badge availability, independent reader-task success
+or Foundation brand approval. Gold remains HOLD.
+
+Local path and anchor checks on the initial committed documentation found
+no broken internal targets. Scope was the inspected README, seed README,
+agent/verification files and architecture/qualification pages, not all
+external links or every repository document.
+
+The seed's license notice now scopes the preserved existing MIT/Apache
+grants to supplied seed material; recipient product licensing remains an
+owner decision. No grant is revoked and the original notices are unchanged.
+The producer license explanation now references the actual Foundation
+Framework section rather than the local governance file. Owner acceptance
+of the license treatment remains outstanding.

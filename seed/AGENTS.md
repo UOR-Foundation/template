@@ -26,8 +26,10 @@ dependency or a prerequisite for reading and applying repository policy.
   an installation command or write journals manually.
 - Portable host or human: use the accepted repository documents, issue/PR
   decisions, Git, actual relevant checks and authenticated provider evidence.
-  No plugin, account, external service or Qortara CLI is required to read,
-  plan and perform otherwise authorized ordinary work. A specifically
+  No plugin, account, external governance service or Qortara CLI is required
+  to read, plan and perform otherwise authorized ordinary work under available
+  accepted policy. If required Foundation policy is not accessible and is not
+  already available in an accepted local record, do not guess its contents. A specifically
   mandatory native or hosted capability must be supplied by an authorized
   host or CI path; do not substitute a manual PASS.
 
