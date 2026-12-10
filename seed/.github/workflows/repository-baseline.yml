@@ -25,9 +25,6 @@ jobs:
           HEAD_SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
-          for file in README.md AGENTS.md CLAUDE.md GOVERNANCE.md SECURITY.md ARCHITECTURE_INDEX.md docs/README.md VERIFICATION.md LICENSE CONTRIBUTING.md CODE_OF_CONDUCT.md; do
-            test -f "$file" && test ! -L "$file" && test -s "$file" || { echo "Missing or invalid $file"; exit 1; }
-          done
           case "$EVENT" in
             pull_request) base="$PR_BASE" ;;
             push) base="$PUSH_BASE" ;;
@@ -35,11 +32,24 @@ jobs:
           esac
           [[ "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
           test "$(git rev-parse HEAD)" = "$HEAD_SHA"
+          # Inspect committed blobs, never a redirected or untracked worktree path.
+          for file in README.md AGENTS.md CLAUDE.md GOVERNANCE.md SECURITY.md ARCHITECTURE_INDEX.md docs/README.md VERIFICATION.md LICENSE CONTRIBUTING.md CODE_OF_CONDUCT.md; do
+            entry="$(git ls-tree "$HEAD_SHA" -- "$file")"
+            IFS=$'\t' read -r metadata path <<< "$entry"
+            read -r mode kind oid <<< "$metadata"
+            if [[ "$path" != "$file" || "$kind" != blob || ( "$mode" != 100644 && "$mode" != 100755 ) ]]; then
+              echo "Missing or invalid committed document: $file"
+              exit 1
+            fi
+            size="$(git cat-file -s "$oid")"
+            (( size > 0 )) || { echo "Empty committed document: $file"; exit 1; }
+          done
           [[ "$base" =~ ^[0-9a-f]{40}$ ]]
           if [[ "$base" == 0000000000000000000000000000000000000000 ]]; then
             test "$EVENT" = push
             base="$(git hash-object -t tree -w --stdin </dev/null)"
           else
             git cat-file -e "$base^{commit}"
+            git merge-base --is-ancestor "$base" "$HEAD_SHA"
           fi
           git diff --check "$base" "$HEAD_SHA" --

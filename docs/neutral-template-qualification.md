@@ -54,3 +54,22 @@ only. It does not attest conformance or authorize a merge. No expensive
 consumer checks are invoked by it. Product-specific workflows and accepted
 mandatory governance checks remain independently required. CI budget savings
 are NOT_MEASURED.
+
+## Local baseline regression
+
+The first exact workflow blob (`a0b84d6`) was reconstructed locally, its Git
+blob identity verified and its inline shell tested against 15 actual scratch
+Git histories. Two negative cases failed: a redirected parent directory and
+an untracked document could satisfy the file-presence check.
+
+The successor checks committed, nonempty regular blobs at the expected HEAD
+and requires the supplied noninitial base to be an ancestor. The corrected
+workflow blob `2512689368b9773f2326d84d4768ea5cdba29db7` passed all 16
+regressions on Linux (Git and Bash), including those two refusals and a new
+nonancestor-base refusal. The test source is
+[tests/neutral-template/test_baseline.py](../tests/neutral-template/test_baseline.py).
+Run `python3 tests/neutral-template/test_baseline.py` at the producer root;
+Python is a producer test tool, not a mandatory consumer runtime.
+The fixtures contain synthetic documents. GitHub Actions execution, provider
+policy, protected merge behavior, native product checks and actual consumer
+onboarding are not qualified by this result.
