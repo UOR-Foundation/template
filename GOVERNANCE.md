@@ -7,7 +7,8 @@ and accepted repository-specific decisions establish obligations and authority.
 
 The [authenticated owner decision](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7420116164)
 records @afflom as accountable Template owner and amendment authority, and
-@humuhumu33 for Prism/Template technical review under existing rules.
+@humuhumu33 for Template technical review under existing rules. See the linked
+decision for the original scope; this summary does not expand it.
 This document records that decision; it grants no new role or exception.
 
 ## Decisions
@@ -22,12 +23,13 @@ enforcement must be verified; a successful technical check is not approval.
 The accountable owner must accept policy amendments and any applicable
 exceptions. The proposed neutral template in
 [#121](https://github.com/UOR-Foundation/template/issues/121) is not an
-accepted amendment. The current technical contract and instruction lock
-remain in force until an authorized qualified successor is admitted.
+accepted amendment. The historical instruction-lock action remains open until the neutral
+successor is authorized and qualified. Historical product contracts do not
+constitute admission requirements for this repository.
 
 ## Unresolved actions
 
-The exact repository admission process, local security arrangements,
+The exact repository admission process, repository-local security arrangements,
 effective check-source protection and external instruction-lock reconciliation
 remain subject to the recorded owner actions in
 [#114](https://github.com/UOR-Foundation/template/issues/114) and

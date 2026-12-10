@@ -63,3 +63,18 @@ documents, five historical evidence files byte-identical, and original
 managed AGENTS block intact. No consumer-dependent root application remains.
 The current branch's Gold README and full root provider execution remain
 NOT_RUN for final acceptance. The legacy CI status is still required on main.
+
+## Repository-local authority and security reconciliation
+
+The Foundation-wide security policy (source blob
+0a46cf5ff1417bd5a30df3a7d2d1f64725754d7c) expressly applies to all
+Foundation repositories. Its private advisory/email routes, response
+targets and disclosure procedure are inherited. The producer SECURITY.md
+now distinguishes these established policy requirements from unverified
+channel availability, local incident delegation and supported-version
+policy. No report was sent and no live channel test is claimed.
+
+Governance and maintainer records reference the actual #114 decision,
+preserve historical review scope, and do not require consumer review or
+product qualification. The earlier exact maintainer-directory proposal is
+retained in Git; the successor clarifies its descriptive nature and scope.

@@ -13,7 +13,7 @@ The [authenticated owner decision in #114](https://github.com/UOR-Foundation/tem
 | Scope | Recorded identity |
 | --- | --- |
 | Accountable Template owner and amendment authority | @afflom |
-| Prism/Template technical review under existing rules | @humuhumu33 |
+| Template technical review under existing rules (see original recorded scope) | @humuhumu33 |
 
 No local exception to Foundation review requirements was requested. Other
 appointments and scopes are not established by this directory.
@@ -39,6 +39,6 @@ This is a bounded sample of non-bot merged pull requests, not a full census.
 
 Future owner/maintainer appointments need authenticated decisions and
 explicit scopes. Discord account identities are not inferred from GitHub
-logins and must be verified privately before role assignment. This file
-does not change the template contract, locked files, implementation,
-CI checks or repository settings.
+logins and must be verified privately before role assignment. This directory does not itself change policy, appoint maintainers, grant
+approval or change effective repository settings. Historical contributions
+are evidence, not dependencies of the neutral Template.
