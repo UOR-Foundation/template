@@ -62,3 +62,8 @@ from an existing npm bundle or approve a merge solely to legitimize it.
 The neutral seed's exact committed tree now has local Git bootstrap
 evidence. Native GitHub creation and recipient authority remain distinct
 acceptance decisions. See the [qualification record](../neutral-template-qualification.md).
+
+The [legacy transfer checkpoint](../legacy-starter-transfer.md) records exact
+58/58 package/source blob correspondence, two byte-preserving quarantine
+projections, and consumer-specific source/Pages boundaries. The preferred
+PrismPM-owned authoring subtree remains a proposal, not an accepted release.

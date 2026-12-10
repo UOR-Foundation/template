@@ -202,3 +202,11 @@ packager interface can select an explicit admitted legacy commit during
 transition; it does not itself establish release eligibility. C1 disposition,
 source admission and technical starter custody remain separate necessary
 work. No consumer modification, repin or publication is performed here.
+
+## Legacy transfer evidence
+
+See [legacy starter transfer](legacy-starter-transfer.md) for the full
+source-bound quarantine projection manifest and consumer transition gates.
+Both Git tree projections were created and read back with exact path, mode
+and blob parity. They are not admitted technical releases; cross-repository
+implementation, lock amendments and actual package qualification remain held.
