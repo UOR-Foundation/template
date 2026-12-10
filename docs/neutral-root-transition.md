@@ -18,9 +18,12 @@ Neither inclusion nor a successful test establishes effective provider enforceme
 unchanged; accountable owner decisions on protected work remain separate.
 The producer and seed have different identity and evidence boundaries.
 
-Root AGENTS.md retains the existing managed Qortara section verbatim;
-CLAUDE.md retains its existing managed routing. The historical external
-instruction-lock action and original provenance records are preserved.
+At checkpoint `e2e8721c`, root AGENTS.md and CLAUDE.md retained the managed
+Qortara routing verbatim. The [proposed portability amendment](https://github.com/UOR-Foundation/template/pull/122#issuecomment-7603470280)
+replaces those producer-only blocks with tool-neutral evidence requirements.
+It does not retire an existing obligation before authorized admission.
+The historical external instruction-lock action and original provenance
+records are preserved byte-identically; their disposition remains separate.
 At the initial author checkpoint, native required evidence and hosted execution
 were NOT_RUN and no replacement status was configured. The producer workflow
 reuses seed hygiene and tests at the actual tested revision. See the subsequent

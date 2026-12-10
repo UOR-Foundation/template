@@ -25,7 +25,9 @@ or evidence as recipient facts.
 
 Portable repository instructions and independent CI provide the common
 access path. Authorized native Qortara and connected plugin/MCP capabilities
-enhance governance; no route waives mandatory checks. See
+enhance governance; the proposed producer policy requires evidence outcomes,
+not a particular runtime, except for expressly accepted applicable tool-specific
+obligations. No route waives mandatory checks. See
 [seed/AGENTS.md](../../seed/AGENTS.md). Do not introduce another bootstrap
 cycle or infer authority from an available tool.
 

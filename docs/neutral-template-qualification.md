@@ -70,8 +70,8 @@ review, actual badge rendering and banner approval.
 | Seed purity | No producer authority, journals, locks, private records or product-specific requirements |
 | Portable path | Offline agent reads policies, determines scope and required evidence, refuses missing mandatory authority or verifier |
 | Connected path | Actual host plugin/MCP discovery and bounded use; no implied authorization |
-| Native path | Actual qualified runtime and repository-bound required receipts where applicable |
-| Baseline CI | Correct base/head, positive and negative checks, exact producer readback, no omitted native obligations |
+| Optional native path | Actual qualified runtime receipts when used; mandatory only for an expressly accepted applicable tool-specific obligation |
+| Baseline CI | Correct base/head, positive and negative checks, exact producer readback, no omitted applicable mandatory obligations |
 | Historical custody (not a Template gate) | Preserve legacy source and package evidence; consumer admission and migration remain separate |
 | Reader acceptance | Real rendering, links, first action, asset approval and editorial review |
 | Delivery | Accountable owner acceptance, exact-head admission and effective GitHub controls |
