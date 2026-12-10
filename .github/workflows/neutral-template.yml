@@ -39,5 +39,12 @@ jobs:
             IFS=$'\t' read -r metadata path <<< "$entry"
             read -r mode kind oid <<< "$metadata"
             [[ "$path" == "$file" && "$kind" == blob && "$mode" == 100644 ]]
-            (( $(git --no-replace-objects cat-file -s "$oid") > 0 ))
+            size="$(git --no-replace-objects cat-file -s "$oid")"
+            (( size > 0 ))
+            text_size="$(git --no-replace-objects cat-file blob "$oid" | LC_ALL=C tr -d '\000' | wc -c)"
+            (( text_size == size ))
+            git --no-replace-objects cat-file blob "$oid" | iconv -f UTF-8 -t UTF-8 >/dev/null
+            git --no-replace-objects cat-file blob "$oid" | LC_ALL=C grep -a '[^[:space:]]' >/dev/null
           done
+      - name: Regression-test producer root guard
+        run: python3 tests/producer/test_root.py

@@ -42,3 +42,25 @@ No replacement required status has been configured.
 A green local gate is not a release or owner decision. No consumer
 compiler is required by the neutral base. No automatic consumer migration
 is authorized.
+
+## Local producer qualification
+
+Initial exact workflow blob 41bf0b25 passed 7/10 local Git fixture tests.
+Three planted defects escaped: blank CODEOWNERS, binary MAINTAINERS and
+invalid UTF-8 CHANGELOG. Corrected workflow blob
+30dc02bc297fbbb7233242d98a58b8d01ed84205 now checks tracked nonempty,
+nonblank, valid UTF-8 and NUL-free regular blobs for those producer files.
+Portable test blob 7556e0552c336d639d1c17d3410f97a5ab08cfa6 passed 10/10.
+The test uses the exact seed and test trees, plus synthetic producer
+identity records. It is not an actual provider or authority test.
+Replayed previous exact baseline 24/24 and seed bootstrap 2/2, all passing.
+The root check cannot authenticate the accepted ownership semantics of
+CODEOWNERS or the trustworthiness of its own source; those remain separate
+provider and review gates.
+
+Readback at the first final-root commit 2f82dd9d confirmed all 15 inspected
+required/governance entrypoints present, 40 local links resolved across nine
+documents, five historical evidence files byte-identical, and original
+managed AGENTS block intact. No consumer-dependent root application remains.
+The current branch's Gold README and full root provider execution remain
+NOT_RUN for final acceptance. The legacy CI status is still required on main.

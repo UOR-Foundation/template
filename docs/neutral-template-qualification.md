@@ -1,5 +1,7 @@
 # Neutral template qualification
 
+> **Final-root candidate:** see [transition qualification](neutral-root-transition.md). Prior implementation-branch receipts below are historical and remain preserved; the current candidate removes legacy technical files from its root only.
+
 Candidate v1.3. The branch implements reusable seed documents and a proposed
 lightweight baseline check while preserving the legacy technical tree.
 It does not constitute an accepted Foundation release.

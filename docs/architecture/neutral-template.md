@@ -1,5 +1,7 @@
 # Technology-neutral template architecture
 
+> **Final-root candidate:** the isolated neutral root now implements the proposed separation. See [transition status and holds](../neutral-root-transition.md). Earlier descriptions of the transitional branch below remain historical; the current candidate omits the legacy technical root and workflow.
+
 Status: PROPOSED. Candidate v1.3 under [#121](https://github.com/UOR-Foundation/template/issues/121).
 The recorded Template accountable owner is @afflom; this page is not an approval.
 
