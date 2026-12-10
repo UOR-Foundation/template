@@ -100,3 +100,29 @@ owner decision. No grant is revoked and the original notices are unchanged.
 The producer license explanation now references the actual Foundation
 Framework section rather than the local governance file. Owner acceptance
 of the license treatment remains outstanding.
+
+## Adversarial follow-up
+
+A subsequent local challenge on workflow blob 25126893 found that blank
+documents and documents containing NUL bytes could pass the structural
+hygiene check. Both failures are preserved in the author-side run record.
+The corrected workflow (blob 2830469d10f9f5af1c36e487cb4fa2282903c5b2)
+refuses blank, NUL-containing and invalid UTF-8 required documents, disables
+Git replacement-object interpretation, and retains the earlier tracked-path,
+revision and ancestry checks. All 24 fixture regressions passed on Linux
+(Git 2.47.3, Python 3.13.5, Bash). Test blob
+7d9394f07eed440446e2853b9376df423a01e944. No hosted run or semantic policy
+validation is claimed.
+
+Added a producer-only cheap regression workflow, not a new required status
+or consumer runtime dependency. No expensive checks are dispatched by it:
+the small fixture suite is run on every producer change because it directly
+tests the seed's common assurance mechanism and has no consumer build.
+Current legacy check remains unchanged. The workflow runs candidate tests
+in a read-only job; independent accepted workflow/source protection and
+effective required check configuration remain admission requirements.
+
+Portable instructions now specify local Git discovery, actual issue/PR
+classification and an evidence record; no alternate journal format or
+engine is introduced. The PR template is a human/agent workflow aid,
+not an approval or mandatory evidence authenticity mechanism.

@@ -29,8 +29,8 @@ dependency or a prerequisite for reading and applying repository policy.
   No plugin, account, external governance service or Qortara CLI is required
   to read, plan and perform otherwise authorized ordinary work under available
   accepted policy. If required Foundation policy is not accessible and is not
-  already available in an accepted local record, do not guess its contents. A specifically
-  mandatory native or hosted capability must be supplied by an authorized
+  already available in an accepted local record, do not guess its contents. A
+  specifically mandatory native or hosted capability must be supplied by an authorized
   host or CI path; do not substitute a manual PASS.
 
 ## Common work procedure
@@ -56,3 +56,33 @@ Qortara ledger or Shadow Genome records. Missing authority or unavailable
 mandatory capability blocks the affected operation, not unrelated work that
 is explicitly permitted by accepted policy. Surface conflicts to the
 accountable owner.
+
+## Portable execution details
+
+When no plugin or native Qortara is available, use these steps directly.
+Do not install a substitute engine or contact a service without authorization.
+
+- Read the actual repository instructions and accepted authority records
+  before editing. Verify the repository identity and current branch/revision
+  with your host; for Git, `git rev-parse --show-toplevel`,
+  `git rev-parse HEAD` and `git status --short` are useful read-only checks.
+  Identify the accepted base using trusted repository/provider evidence,
+  not an assumed branch name or an untrusted issue statement.
+- Record intended scope and work classification in the actual issue/PR.
+  Inspect the exact change and its affected dependencies; distinguish
+  ordinary work from policy, ownership, security and release changes.
+  If authority or a mandatory verifier is absent, record the affected hold.
+- Run the commands in the accepted verification map. Record the actual
+  execution and trusted provider check identity when applicable, including
+  missing/failed/skipped outcomes. Review the diff and rebind evidence
+  after any material change. Use the PR evidence template; never write
+  substitute Qortara ledger entries.
+- If policy requires a Qortara-produced result, use an authorized qualified
+  operator or CI path for that result. The portable path does not grant a
+  waiver. Do not request credentials, bypass protection, or mislabel an
+  unavailable result as passing.
+
+The local hygiene workflow is not the source of policy or permission.
+A modified workflow cannot approve its own weakening. Check its accepted
+source, actual required status and applicable reviewer authority before
+protected admission.

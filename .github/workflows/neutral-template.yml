@@ -1,0 +1,22 @@
+# Producer-side neutral seed regression, not recipient admission.
+name: neutral template qualification
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: neutral-template-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  regression:
+    name: neutral seed regression
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run local fixture regressions
+        run: python3 tests/neutral-template/test_baseline.py

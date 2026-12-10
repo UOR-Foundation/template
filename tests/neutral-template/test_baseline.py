@@ -76,4 +76,27 @@ class BaselineTests(unittest.TestCase):
     def test_push(self):
         (self.root/'README.md').write_text('# New\n'); self.commit('update'); self.assertPass(self.run_gate(event='push'))
 
+    def test_whitespace_only_document(self):
+        (self.root/'GOVERNANCE.md').write_text('\n\n'); self.commit('blank'); self.assertRefuse(self.run_gate())
+    def test_binary_document(self):
+        (self.root/'GOVERNANCE.md').write_bytes(b'Fake policy\x00\n'); self.commit('binary'); self.assertRefuse(self.run_gate())
+    def test_replacement_commit_cannot_hide_missing_document(self):
+        (self.root/'GOVERNANCE.md').unlink(); broken=self.commit('missing policy')
+        self.git('replace',broken,self.base)
+        self.assertRefuse(self.run_gate())
+    def test_real_pr_merge_commit(self):
+        self.git('checkout','-qb','topic'); (self.root/'README.md').write_text('# Topic\n'); self.commit('topic')
+        self.git('checkout','-q','main'); (self.root/'new.md').write_text('# Base advance\n'); base=self.commit('base advances')
+        self.git('merge','--no-ff','-qm','test merge','topic'); self.assertPass(self.run_gate(base=base))
+    def test_binary_after_long_text(self):
+        (self.root/'GOVERNANCE.md').write_bytes(b'Policy\n'*20000+b'\x00'); self.commit('late NUL'); self.assertRefuse(self.run_gate())
+    def test_invalid_utf8(self):
+        (self.root/'GOVERNANCE.md').write_bytes(b'Policy\xff\n'); self.commit('invalid UTF8'); self.assertRefuse(self.run_gate())
+    def test_unicode_document(self):
+        (self.root/'GOVERNANCE.md').write_text('# Règles – 日本語\n'); self.commit('unicode'); self.assertPass(self.run_gate())
+    def test_replacement_commit_cannot_change_content_with_ancestor(self):
+        (self.root/'GOVERNANCE.md').write_text('# Valid policy\n'); good=self.commit('valid policy')
+        (self.root/'GOVERNANCE.md').unlink(); broken=self.commit('missing policy')
+        self.git('replace',broken,good)
+        self.assertRefuse(self.run_gate())
 if __name__=='__main__': unittest.main(verbosity=2)
