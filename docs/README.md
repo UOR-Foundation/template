@@ -1,9 +1,14 @@
 # Architecture owner register
 
-This repository's architecture-owner map. Link accepted decisions and
-revision-bound contracts here, never grant approvals through index prose.
+This is the sole repository architecture entrypoint register referenced by
+[ARCHITECTURE_INDEX.md](../ARCHITECTURE_INDEX.md). A registered proposal is not
+an accepted design or authority grant.
 
-## Architecture owner register
+| Scope | Page | Status | Accountable owner |
+| --- | --- | --- | --- |
+| Neutral template and distribution boundary | [Architecture proposal](architecture/neutral-template.md) | PROPOSED, pending acceptance | @afflom (recorded in #114) |
 
-No owner pages are registered yet. Coverage is NOT_ESTABLISHED until
-scoped owners are added and their design accepted.
+Coverage of existing technical architecture remains NOT_ESTABLISHED until
+scoped owner records are accepted. See
+[#114](https://github.com/UOR-Foundation/template/issues/114) and
+[#121](https://github.com/UOR-Foundation/template/issues/121).

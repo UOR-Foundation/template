@@ -1,0 +1,6 @@
+# Operating system and editor artifacts
+.DS_Store
+*.swp
+*~
+.idea/
+# Add project-owned build outputs and local secret-file patterns as applicable.

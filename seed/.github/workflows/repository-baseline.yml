@@ -1,0 +1,45 @@
+# Candidate baseline hygiene only. Not a governance or product admission gate.
+name: repository baseline
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  baseline:
+    name: repository baseline
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check seed documents and changed whitespace
+        shell: bash
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PUSH_BASE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          for file in README.md AGENTS.md CLAUDE.md GOVERNANCE.md SECURITY.md ARCHITECTURE_INDEX.md docs/README.md VERIFICATION.md LICENSE CONTRIBUTING.md CODE_OF_CONDUCT.md; do
+            test -f "$file" && test ! -L "$file" && test -s "$file" || { echo "Missing or invalid $file"; exit 1; }
+          done
+          case "$EVENT" in
+            pull_request) base="$PR_BASE" ;;
+            push) base="$PUSH_BASE" ;;
+            *) exit 1 ;;
+          esac
+          [[ "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
+          test "$(git rev-parse HEAD)" = "$HEAD_SHA"
+          [[ "$base" =~ ^[0-9a-f]{40}$ ]]
+          if [[ "$base" == 0000000000000000000000000000000000000000 ]]; then
+            test "$EVENT" = push
+            base="$(git hash-object -t tree -w --stdin </dev/null)"
+          else
+            git cat-file -e "$base^{commit}"
+          fi
+          git diff --check "$base" "$HEAD_SHA" --

@@ -1,10 +1,35 @@
 # Repository governance
 
+The [Foundation Governance Framework](https://github.com/UOR-Foundation/.github/blob/main/governance/GOVERNANCE.md)
+and accepted repository-specific decisions establish obligations and authority.
+
 ## Roles
-The accountable owner and maintainer decision authority are NOT_ESTABLISHED.
+
+The [authenticated owner decision](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7420116164)
+records @afflom as accountable Template owner and amendment authority, and
+@humuhumu33 for Prism/Template technical review under existing rules.
+This document records that decision; it grants no new role or exception.
 
 ## Decisions
-The required review, decision, and approval process is NOT_ESTABLISHED.
+
+Use the existing Foundation review and change-control process. The
+[CODEOWNERS proposal #116](https://github.com/UOR-Foundation/template/pull/116)
+remains held until its admission obligations are met. Current provider
+enforcement must be verified; a successful technical check is not approval.
 
 ## Amendments
-The authority for policy changes, exceptions, and escalation is NOT_ESTABLISHED.
+
+The accountable owner must accept policy amendments and any applicable
+exceptions. The proposed neutral template in
+[#121](https://github.com/UOR-Foundation/template/issues/121) is not an
+accepted amendment. The current technical contract and instruction lock
+remain in force until an authorized qualified successor is admitted.
+
+## Unresolved actions
+
+The exact repository admission process, local security arrangements,
+effective check-source protection and external instruction-lock reconciliation
+remain subject to the recorded owner actions in
+[#114](https://github.com/UOR-Foundation/template/issues/114) and
+[#121](https://github.com/UOR-Foundation/template/issues/121).
+Do not infer permission from this file, a tool response or administrative access.
