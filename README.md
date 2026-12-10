@@ -1,91 +1,143 @@
-# UOR Prism template
+# UOR Foundation Repository Template
 
-The starting point for every Prism application: a repository whose every claim
-is registered, specified as a scenario, and proved by Lean's kernel, all
-checked by one command that runs in its own process.
+![UOR Foundation Repository Template: technology-neutral repository governance](docs/assets/template-banner.svg)
 
-```sh
-npx prism-code@latest init my-app
-cd my-app
-npx prism-code check
-npx prism-code build
+[![Neutral seed regression on main](https://github.com/UOR-Foundation/template/actions/workflows/neutral-template.yml/badge.svg?branch=main)](https://github.com/UOR-Foundation/template/actions/workflows/neutral-template.yml)
+[![License: MIT or Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](LICENSE)
+
+Every Foundation project needs a reliable way to establish ownership, explain its
+purpose, protect changes and demonstrate that its work is correct. Those
+requirements should not force projects to use the same language or build system.
+
+This template provides a technology-neutral starting point for repository
+governance, documentation, security and verification. Projects add their own
+product code and relevant technical checks. The template repository (producer)
+maintains reusable starting files (the seed), separate from its own ownership
+and evidence records. Start by inspecting and exporting those files locally.
+See [the delivery record](https://github.com/UOR-Foundation/template/issues/121)
+for owner acceptance, admission and release status.
+
+## Contents
+
+- [Start here](#start-here)
+- [What the template provides](#what-the-template-provides)
+- [Governance access](#governance-access)
+- [Qualification](#qualification)
+- [Repository layout](#repository-layout)
+- [Contributing and security](#contributing-and-security)
+- [License](#license)
+
+## Start here
+
+To evaluate or adopt the neutral template, read the
+[seed README](seed/README.md), then the [agent instructions](seed/AGENTS.md)
+and [verification guidance](seed/VERIFICATION.md). You should be able to
+identify who must establish local authority, which checks apply and what
+evidence is needed without installing any consuming project or Qortara Logic,
+an optional governance automation tool.
+
+Use the committed seed export below rather than GitHub's whole-repository
+**Use this template** action, which can copy producer-specific authority and
+evidence. Verify the selected revision and its admission record before relying
+on it as an approved release.
+
+### Try the neutral seed locally
+
+From an inspected local checkout of the selected revision, run the following
+in a POSIX shell with Git and tar. Use only a verified seed tree; this is a
+scratch evaluation, not a release installation or approval.
+
+```bash
+set -eu
+revision=$(git --no-replace-objects rev-parse --verify 'HEAD^{commit}')
+scratch=$(mktemp -d)
+mkdir "$scratch/repository"
+git --no-replace-objects archive --format=tar "$revision:seed" > "$scratch/seed.tar"
+tar -xf "$scratch/seed.tar" -C "$scratch/repository"
+git -C "$scratch/repository" init -q -b main
+git -C "$scratch/repository" status --short
+printf 'Scratch repository: %s\n' "$scratch/repository"
 ```
 
-`init` writes this template from the copy `prism-code` carries, each file
-admitted by its BLAKE3 label, so it reads nothing from the network. `check` and
-`build` need no container, toolchain, workflow or server.
+Success means the scratch repository contains the neutral documents and
+workflow at its root, without copied producer ownership or journal history.
+The files are uncommitted. Inspect the generated repository and follow its
+README before establishing actual owner authority and provider checks.
+Remove the scratch directory when finished. No consumer compiler, plugin,
+MCP connection or Qortara runtime is required for this evaluation.
 
-A Prism application is modeled in [LexLean](https://github.com/UOR-Foundation/LexLean),
-proved by Lean's kernel, and built by [`prism-code`](https://www.npmjs.com/package/prism-code)
-into a holo: one content-addressed archive that holds the model, the
-WebAssembly guest, its view and its acceptance vectors. Anyone can check a holo
-before it runs, offline, with `prism-code verify`.
+For maintainers evaluating distribution, see the [architecture record](docs/architecture/neutral-template.md)
+and [qualification record](docs/neutral-template-qualification.md).
 
-## What you get
+## What the template provides
 
-| Feature | What it means |
+| Common responsibility | Repository-specific decision |
 | --- | --- |
-| **One command** | `prism-code check` is the acceptance boundary, the same on every machine. `prism-code build` also writes the app and replays every acceptance vector. |
-| **Claims you can audit** | `model/` registers every claim with an honesty level, and `CONFORMANCE.md` is generated from it. A claim without a scenario, or a `build` claim whose theorems Lean does not prove, fails `check`. |
-| **Proof, not tests** | A `build` claim names the theorems of the model that prove it. `check` refuses the claim unless Lean's kernel proved each, within its declared axioms, in that same run. |
-| **Typed refusals** | A registered failure names the exact refusal it answers, and `build` refuses it unless an acceptance vector answered with that refusal is replayed. |
-| **A bound policy** | `template.lock` binds the universal policy files by BLAKE3 label, and `check` refuses one that changed. |
+| Governance and accountable ownership | Authorized maintainers, approval and exception rules |
+| Clear documentation and architecture | Product purpose, interfaces and owned design |
+| Security and contribution intake | Applicable reporting channel and response policy |
+| CI assurance and traceable evidence | Relevant builds, tests, security checks and release gates |
+| Agent guidance | Supported host and approved execution capabilities |
 
-## The template is a Prism application
+The [Foundation Governance Framework](https://github.com/UOR-Foundation/.github/blob/main/governance/GOVERNANCE.md)
+and [Repository Standards](https://github.com/UOR-Foundation/.github/blob/main/STANDARDS.md)
+remain authoritative. The template does not establish a second governance
+framework or replace project-specific accepted obligations.
 
-`app/` is the **template contract checker**. A repository built from this
-template inherits universal policy files it must never edit. For each of the
-three that `template.lock` binds, the checker takes the locked label and the
-label actually on disk, and answers `conformant` or names every file that
-drifted.
+## Governance access
 
-What makes it Prism and not a script: Lean proves the verdict is right.
+All contributors follow the same accepted repository policies.
 
-```
-theorem conformant_decides : conformant observation = true ↔ Conformant observation
-theorem accepts_exactly_a_request : accepts length = true ↔ length = 192
-```
+- Portable: read the repository's instructions, governance, security,
+  architecture and verification records; use authorized Git and CI.
+- Native Qortara: use an authorized, qualified local runtime when available.
+- Connected Qortara: consult the [canonical plugin repository](https://github.com/MythologIQ-Labs-LLC/qortara-logic-plugin)
+  and [connection guide](https://github.com/MythologIQ-Labs-LLC/qortara-logic-plugin/blob/main/CONNECT.md)
+  for the host-specific integration and verify actual capabilities.
 
-`Conformant` says every observed label equals its locked label. The first
-claim is registered as `TC-01`; the second, `TC-02`, is its refusal: any request
-that is not three pins answers `invalid request`, which `build` replays on four
-such requests. Both are specified in `features/suites/contract.feature`. Keep
-them as a worked example, or replace `app/src/Contract.lex.tex` with your own
-model and the rows of `model/ids.toml` with your own claims.
+None of these access routes grants approval or waives mandatory checks. An
+unavailable required verifier blocks the affected operation.
 
-## Everyday commands
+## Qualification
 
-| Command | What it does |
-| --- | --- |
-| `prism-code check` | Checks the model, has Lean's kernel prove every theorem, and enforces R1 to R6 over the registers, the scenarios and `template.lock`. |
-| `prism-code build` | Regenerates `CONFORMANCE.md` from `model/`, runs `check`, then writes the app under `app/.prism/build` and replays every acceptance vector. |
-| `prism-code verify` | Checks a built app again: its archive, its world and its vectors. |
+The producer workflow tests root hygiene, the neutral baseline and committed
+seed export. Template qualification and release are independent of every
+consuming repository. The seed workflow does not replace a recipient's own
+required product or governance checks. The qualification badge reports the workflow on `main`, not release approval
+or effective branch protection. Verify the actual required check configuration
+and exact revision separately.
 
-## For coding agents
-
-[AGENTS.md](AGENTS.md) holds the rules R1 to R6 and the required order of work.
-Read it first. Every refusal `check` reports names the rule it enforces.
-`init` also writes the Prism skill into `.claude/skills/prism` and
-`.agents/skills/prism`.
-
-Repositories generated from this template are already Qortara-initialized; do
-not re-append managed sections; keep `.qortara/` journals empty here. The kit
-these files came from is pinned in
-[docs/qortara-template-pin.json](docs/qortara-template-pin.json).
+Read the [qualification record](docs/neutral-template-qualification.md) for
+current evidence and outstanding gates. The [active campaign](https://github.com/UOR-Foundation/template/issues/121)
+tracks the transition, authority and delivery.
 
 ## Repository layout
 
-| Path | Owner | Purpose |
-| --- | --- | --- |
-| `app/` | project | The Prism application: its LexLean model, the Foundation library it imports, and its project files. |
-| `model/` | project | The claim, authority and ledger registers: the single source of every claim (R1). |
-| `features/suites/` | project | One Gherkin scenario per registered ID (R3). |
-| `CONFORMANCE.md` | generated | Written by `prism-code build`, never by hand. |
-| `AGENTS.md`, `VERIFICATION.md`, `template-contract.json`, `template.lock` | universal policy | Bound by `template.lock`. Changes arrive only as a template release. |
+| Location | Purpose |
+| --- | --- |
+| [seed/](seed/) | Reusable technology-neutral repository content |
+| [docs/architecture/](docs/architecture/) | Architecture and dependency boundaries |
+| [GOVERNANCE.md](GOVERNANCE.md) | Producer governance and accepted decision references |
+| [SECURITY.md](SECURITY.md) | Producer security policy and unresolved local arrangements |
+| [tests/neutral-template/](tests/neutral-template/) | Producer-only regression and bootstrap tests |
+| [VERIFICATION.md](VERIFICATION.md) | Producer qualification map |
+| [MAINTAINERS.md](MAINTAINERS.md) | Descriptive ownership and contribution evidence |
 
-[TEMPLATE-CONTRACT.md](TEMPLATE-CONTRACT.md) defines the inherited policy, the
-`template/2` register and the lock. [VERIFICATION.md](VERIFICATION.md) defines
-the acceptance boundary, and [TEMPLATE-VERIFICATION.md](TEMPLATE-VERIFICATION.md)
-records this repository's planted defects.
+The producer retains its own records. Recipient governance must be established
+for the recipient repository, not inferred from copied files. Historical
+repository documentation is preserved at its
+[original revision](https://github.com/UOR-Foundation/template/blob/7bac617a78a1f8cf8a855409400baa0d76dd3f7d/README.md).
 
-Licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE).
+## Contributing and security
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+and the [repository instructions](AGENTS.md) before proposing changes.
+Use the authenticated admission and owner records to determine operative
+requirements. Do not
+disclose vulnerability details in public issues; see [SECURITY.md](SECURITY.md).
+
+## License
+
+The repository's existing [license](LICENSE) offers [MIT](LICENSE-MIT) or
+[Apache-2.0](LICENSE-APACHE). Foundation-wide licensing policy and any
+repository-specific exception are separate owner decisions. The neutral transition does not amend existing grants.

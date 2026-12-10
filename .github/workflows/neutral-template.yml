@@ -1,0 +1,50 @@
+# Producer-side neutral seed regression, not recipient admission.
+name: neutral template qualification
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: neutral-template-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  regression:
+    name: neutral seed regression
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Run local fixture regressions
+        run: python3 tests/neutral-template/test_baseline.py
+      - name: Qualify committed seed export and initial repository
+        run: python3 tests/neutral-template/test_seed.py
+      - name: Qualify producer root at tested revision
+        shell: bash
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PUSH_BASE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
+          HEAD_SHA: ${{ github.sha }}
+          PYTHONPATH: tests/neutral-template
+        run: |
+          set -euo pipefail
+          python3 -c 'import subprocess; from test_baseline import SCRIPT; subprocess.run(["bash", "-c", SCRIPT], check=True)'
+          for file in .github/CODEOWNERS MAINTAINERS.md CHANGELOG.md; do
+            entry="$(git --no-replace-objects ls-tree "$HEAD_SHA" -- "$file")"
+            IFS=$'\t' read -r metadata path <<< "$entry"
+            read -r mode kind oid <<< "$metadata"
+            [[ "$path" == "$file" && "$kind" == blob && "$mode" == 100644 ]]
+            size="$(git --no-replace-objects cat-file -s "$oid")"
+            (( size > 0 ))
+            text_size="$(git --no-replace-objects cat-file blob "$oid" | LC_ALL=C tr -d '\000' | wc -c)"
+            (( text_size == size ))
+            git --no-replace-objects cat-file blob "$oid" | iconv -f UTF-8 -t UTF-8 >/dev/null
+            git --no-replace-objects cat-file blob "$oid" | LC_ALL=C grep -a '[^[:space:]]' >/dev/null
+          done
+      - name: Regression-test producer root guard
+        run: python3 tests/producer/test_root.py
