@@ -2,17 +2,20 @@
 
 ![UOR Foundation Repository Template: technology-neutral repository governance](docs/assets/template-banner.svg)
 
-[![Candidate qualification](https://github.com/UOR-Foundation/template/actions/workflows/neutral-template.yml/badge.svg?branch=feat%2F121-neutral-root&event=pull_request)](https://github.com/UOR-Foundation/template/pull/122)
-[![Architecture and delivery](https://img.shields.io/badge/architecture-proposed-blue)](https://github.com/UOR-Foundation/template/issues/121)
+[![Neutral seed regression on main](https://github.com/UOR-Foundation/template/actions/workflows/neutral-template.yml/badge.svg?branch=main)](https://github.com/UOR-Foundation/template/actions/workflows/neutral-template.yml)
+[![License: MIT or Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](LICENSE)
 
 Every Foundation project needs a reliable way to establish ownership, explain its
 purpose, protect changes and demonstrate that its work is correct. Those
 requirements should not force projects to use the same language or build system.
 
-The proposed canonical template is a technology-neutral starting point for
-repository governance, documentation, security and verification. Projects add
-their own product code and relevant technical checks. This branch contains the
-proposed neutral producer and seed; it is not an accepted or published successor.
+This template provides a technology-neutral starting point for repository
+governance, documentation, security and verification. Projects add their own
+product code and relevant technical checks. The template repository (producer)
+maintains reusable starting files (the seed), separate from its own ownership
+and evidence records. Start by inspecting and exporting those files locally.
+See [the delivery record](https://github.com/UOR-Foundation/template/issues/121)
+for owner acceptance, admission and release status.
 
 ## Contents
 
@@ -26,21 +29,21 @@ proposed neutral producer and seed; it is not an accepted or published successor
 
 ## Start here
 
-If you are evaluating the proposed neutral template, read the
+To evaluate or adopt the neutral template, read the
 [seed README](seed/README.md), then the [agent instructions](seed/AGENTS.md)
 and [verification guidance](seed/VERIFICATION.md). You should be able to
 identify who must establish local authority, which checks apply and what
-evidence is needed without installing a Foundation consumer or Qortara.
+evidence is needed without installing any consuming project or Qortara Logic,
+an optional governance automation tool.
 
-This is a document-first evaluation path, not an assertion that a new neutral
-repository can already be created from the GitHub **Use this template** button.
-The default branch has not yet adopted this candidate. Do not copy
-producer-specific records into a new repository or adopt this candidate
-as an approved release.
+Use the committed seed export below rather than GitHub's whole-repository
+**Use this template** action, which can copy producer-specific authority and
+evidence. Verify the selected revision and its admission record before relying
+on it as an approved release.
 
 ### Try the neutral seed locally
 
-From an inspected local checkout of the candidate revision, run the following
+From an inspected local checkout of the selected revision, run the following
 in a POSIX shell with Git and tar. Use only a verified seed tree; this is a
 scratch evaluation, not a release installation or approval.
 
@@ -63,7 +66,7 @@ README before establishing actual owner authority and provider checks.
 Remove the scratch directory when finished. No consumer compiler, plugin,
 MCP connection or Qortara runtime is required for this evaluation.
 
-For maintainers evaluating distribution, see the [architecture proposal](docs/architecture/neutral-template.md)
+For maintainers evaluating distribution, see the [architecture record](docs/architecture/neutral-template.md)
 and [qualification record](docs/neutral-template-qualification.md).
 
 ## What the template provides
@@ -100,10 +103,9 @@ unavailable required verifier blocks the affected operation.
 The producer workflow tests root hygiene, the neutral baseline and committed
 seed export. Template qualification and release are independent of every
 consuming repository. The seed workflow does not replace a recipient's own
-required product or governance checks. The proposed workflow is not yet an
-effective required status on the default branch. The qualification badge
-refers to the candidate branch, not an approved release or effective
-branch protection.
+required product or governance checks. The qualification badge reports the workflow on `main`, not release approval
+or effective branch protection. Verify the actual required check configuration
+and exact revision separately.
 
 Read the [qualification record](docs/neutral-template-qualification.md) for
 current evidence and outstanding gates. The [active campaign](https://github.com/UOR-Foundation/template/issues/121)
@@ -113,8 +115,8 @@ tracks the transition, authority and delivery.
 
 | Location | Purpose |
 | --- | --- |
-| [seed/](seed/) | Proposed clean, technology-neutral repository content |
-| [docs/architecture/](docs/architecture/) | Proposed architecture and dependency boundaries |
+| [seed/](seed/) | Reusable technology-neutral repository content |
+| [docs/architecture/](docs/architecture/) | Architecture and dependency boundaries |
 | [GOVERNANCE.md](GOVERNANCE.md) | Producer governance and accepted decision references |
 | [SECURITY.md](SECURITY.md) | Producer security policy and unresolved local arrangements |
 | [tests/neutral-template/](tests/neutral-template/) | Producer-only regression and bootstrap tests |
@@ -130,12 +132,12 @@ repository documentation is preserved at its
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 and the [repository instructions](AGENTS.md) before proposing changes.
-Proposed producer instructions here require successor admission. Do not
+Use the authenticated admission and owner records to determine operative
+requirements. Do not
 disclose vulnerability details in public issues; see [SECURITY.md](SECURITY.md).
 
 ## License
 
 The repository's existing [license](LICENSE) offers [MIT](LICENSE-MIT) or
 [Apache-2.0](LICENSE-APACHE). Foundation-wide licensing policy and any
-repository-specific exception are separate owner decisions. This candidate does
-not amend existing grants.
+repository-specific exception are separate owner decisions. The neutral transition does not amend existing grants.

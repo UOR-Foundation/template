@@ -18,9 +18,12 @@ The [authenticated owner decision in #114](https://github.com/UOR-Foundation/tem
 No local exception to Foundation review requirements was requested. Other
 appointments and scopes are not established by this directory.
 
-As of 2026-12-10, `main` has no `.github/CODEOWNERS` file. The proposed
-`* @afflom` routing in [#116](https://github.com/UOR-Foundation/template/pull/116)
-was [approved at the exact reviewed head](https://github.com/UOR-Foundation/template/pull/116#pullrequestreview-6194332334), with its draft admission boundary retained. It is not yet effective on `main`.
+At the pre-transition baseline (`7bac617a`), `main` had no `.github/CODEOWNERS` file.
+The `* @afflom` routing in [#116](https://github.com/UOR-Foundation/template/pull/116)
+was [approved at the exact reviewed head](https://github.com/UOR-Foundation/template/pull/116#pullrequestreview-6194332334).
+The original CODEOWNERS comment is retained with that approved blob as historical
+proposal context; #114 records the owner decision. Verify effective routing
+and provider enforcement at the actual admitted revision.
 The operative governance record, native qualification and separate AGENTS.md
 lock reconciliation remain tracked in [#114](https://github.com/UOR-Foundation/template/issues/114).
 This directory is descriptive evidence, not a substitute for those controls.

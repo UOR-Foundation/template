@@ -1,6 +1,12 @@
 # Legacy Prism starter transfer checkpoint
 
-Status: quarantine projection verified; technical source and release admission
+**Historical consumer-custody record; no Template gate.** All downstream prerequisites
+and retirement conditions recorded below are superseded as Template requirements.
+They remain historical evidence and separate obligations of the consuming project.
+No consumer qualification, approval, migration, release or availability gates Template
+admission, merge, retirement of the legacy root check or release.
+
+Historical status: quarantine projection verified; technical source and release admission
 NOT_ESTABLISHED. This is a migration evidence record under
 [#121](https://github.com/UOR-Foundation/template/issues/121), not a second
 template contract, allow-list, release registry or consumer migration grant.

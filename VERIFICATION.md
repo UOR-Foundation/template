@@ -1,7 +1,6 @@
 # Template producer verification
 
-Status: proposed final-shape candidate; not admitted. This is the producer's
-verification map, not the recipient's accepted map in
+This is the producer's verification map, not the recipient's accepted map in
 [seed/VERIFICATION.md](seed/VERIFICATION.md).
 
 | Obligation | Mechanism | Expected result |

@@ -15,16 +15,16 @@ This document records that decision; it grants no new role or exception.
 
 Use the existing Foundation review and change-control process. The
 [CODEOWNERS proposal #116](https://github.com/UOR-Foundation/template/pull/116)
-remains held until its admission obligations are met. Current provider
+records the approved routing and its separate admission history. Current provider
 enforcement must be verified; a successful technical check is not approval.
 
 ## Amendments
 
 The accountable owner must accept policy amendments and any applicable
-exceptions. The proposed neutral template in
-[#121](https://github.com/UOR-Foundation/template/issues/121) is not an
-accepted amendment. The historical instruction-lock action remains open until the neutral
-successor is authorized and qualified. Historical product contracts do not
+exceptions. Consult the authenticated exact-revision admission and amendment
+decisions in [#121](https://github.com/UOR-Foundation/template/issues/121).
+The historical instruction-lock action requires a separate authorized disposition;
+consult the recorded action and its actual runtime status. Historical product contracts do not
 constitute admission requirements for this repository.
 
 ## Unresolved actions

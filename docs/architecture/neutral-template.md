@@ -1,6 +1,6 @@
 # Technology-neutral template architecture
 
-Status: proposed final-root candidate under [#121](https://github.com/UOR-Foundation/template/issues/121).
+Status and authenticated admission decisions are tracked under [#121](https://github.com/UOR-Foundation/template/issues/121).
 
 ## Dependency invariant
 

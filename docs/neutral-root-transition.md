@@ -1,29 +1,31 @@
 # Isolated neutral producer transition
 
-Status: HELD candidate, not admitted. Parent ec3cf864. This branch is a
-reviewable final-root implementation; the earlier implementation branch
-and default branch are retained. It removes 40 technical files and the
-legacy check from the candidate root only. Historic bytes remain in Git,
+Historical transition record: the isolated final-root implementation began
+at parent ec3cf864. It removes 40 technical files and the legacy check from
+the neutral root. Earlier source revisions remain retained in Git.
+For current admission and effective settings, consult authenticated decisions in
+[#121](https://github.com/UOR-Foundation/template/issues/121) and [#122](https://github.com/UOR-Foundation/template/pull/122). Historic bytes remain in Git,
 and the legacy transfer record preserves exact source projections.
 No change to consumer contracts, provider rules or publication authority.
 
 Foundation v2.2 blob cfac812c5f80fbbd85f78613038b0d0dc8c7f284 sections 6.1,
 6.2 and 8 require Tier 1 core files, CODEOWNERS, CI and version/release
-records. This candidate stages the exact #116 CODEOWNERS blob 67827bf8
-and #117 MAINTAINERS blob 3a692701. Neither proposal becomes operative
-through inclusion. Foundation's zero approving-review baseline remains
+records. The transition retains the exact owner-approved #116 CODEOWNERS blob 67827bf8.
+The revised MAINTAINERS.md blob `20ef5b7500941a72e525e40b7ac3c30abc3f4e12` is descriptive and reflects
+the authenticated #114 owner decision; neither inclusion nor a successful test
+establishes effective provider enforcement. Foundation's zero approving-review baseline remains
 unchanged; accountable owner decisions on protected work remain separate.
 The producer and seed have different identity and evidence boundaries.
 
 Root AGENTS.md retains the existing managed Qortara section verbatim;
 CLAUDE.md retains its existing managed routing. The historical external
 instruction-lock action and original provenance records are preserved.
-Native required evidence is not available in this host and is NOT_RUN.
-The new producer workflow reuses seed hygiene and tests at the actual
-tested revision; hosted execution and effective enforcement are NOT_RUN.
-No replacement required status has been configured.
+At the initial author checkpoint, native required evidence and hosted execution
+were NOT_RUN and no replacement status was configured. The producer workflow
+reuses seed hygiene and tests at the actual tested revision. See the subsequent
+qualification receipts and the live provider settings for later results.
 
-## Independent admission sequence
+## Admission sequence and evidence boundary
 
 1. Resolve repository-local accountable owner, security, external lock and
    license actions. Preserve historical receipts.
@@ -61,8 +63,8 @@ Readback at the first final-root commit 2f82dd9d confirmed all 15 inspected
 required/governance entrypoints present, 40 local links resolved across nine
 documents, five historical evidence files byte-identical, and original
 managed AGENTS block intact. No consumer-dependent root application remains.
-The current branch's Gold README and full root provider execution remain
-NOT_RUN for final acceptance. The legacy CI status is still required on main.
+At that first final-root checkpoint, Gold README and full provider execution
+were NOT_RUN, and the legacy CI status was still required on main.
 
 ## Repository-local authority and security reconciliation
 
@@ -86,11 +88,15 @@ The first hosted candidate run at 1fbf85b2 completed successfully
 all eight reported steps succeeded, including actual seed export and
 producer root qualification. This result applies to that head only.
 
-Before independent review, reconcile inherited Foundation security policy
-in the reusable seed as well as the producer, add a candidate-scoped
-qualification badge and restore a neutral historical documentation link.
+Before the independent review, the successor reconciled inherited Foundation
+security policy in the reusable seed and producer, added a candidate-scoped
+qualification badge (subsequently replaced with a main-scoped badge), and
+restored a neutral historical documentation link.
 Badge rendering and exact-head Gold presentation remain subject to actual
-editorial acceptance. This modifies one seed file, so prior seed tree
-qualification must not be represented as successor exact-tree evidence;
-the existing provider suite must execute on the successor.
+editorial acceptance. That change modified one seed file; prior seed tree qualification does not
+establish successor exact-tree evidence. The independent review of `261462e`
+confirmed the successor seed tree `2f229efc26d92ed0b1db2620227f388e0b3475a4`,
+36 local tests and the successful [hosted run](https://github.com/UOR-Foundation/template/actions/runs/48649295076).
+See the [review receipt](https://github.com/UOR-Foundation/template/pull/122#issuecomment-7601470696)
+for its bounded REMEDIATE disposition and outstanding native/owner gates.
 No downstream project or external skill installation is required by CI.

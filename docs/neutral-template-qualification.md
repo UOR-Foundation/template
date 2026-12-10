@@ -2,11 +2,11 @@
 
 # Neutral template qualification
 
-> **Final-root candidate:** see [transition qualification](neutral-root-transition.md). Prior implementation-branch receipts below are historical and remain preserved; the current candidate removes legacy technical files from its root only.
+> **Final-root transition:** see [transition qualification](neutral-root-transition.md). Earlier implementation-branch receipts below are historical; the neutral root removes legacy technical files while preserving their Git history. Consult [#121](https://github.com/UOR-Foundation/template/issues/121) for authenticated admission and release decisions.
 
-Candidate v1.3. The branch implements reusable seed documents and a proposed
-lightweight baseline check while preserving the legacy technical tree.
-It does not constitute an accepted Foundation release.
+Historical checkpoint v1.3 implemented reusable seed documents and a lightweight
+baseline check alongside the legacy technical tree. It was not an accepted
+Foundation release.
 
 ## Source and review evidence
 
@@ -26,19 +26,42 @@ It does not constitute an accepted Foundation release.
 Original introduction, quick start, features, contract-checker description,
 commands, agent guidance, layout and license are preserved at the
 [immutable baseline README](https://github.com/UOR-Foundation/template/blob/7bac617a78a1f8cf8a855409400baa0d76dd3f7d/README.md).
-The candidate root README redirects technical readers there and retains direct
-links to the authoritative legacy contract and verification. Its opening,
-navigation and evaluation path are rewritten for the neutral candidate.
+The neutral README redirects historical technical readers to that immutable
+baseline, which retains the original contract and verification links. Its
+opening, navigation and evaluation path describe the neutral repository.
 No generated CONFORMANCE content is edited. No README generator was identified
 in the inspected current tree or check workflow; future release ownership
 requires confirmation.
 
 The new SVG is candidate title art, created for this repository, not an
 approved Foundation mark. Owner/editorial acceptance and actual rendered
-desktop/mobile usability remain NOT_RUN. The current-main CI badge is scoped
-to the legacy check, not this candidate. External badge rendering, link
-availability, independent first-reader success, formatter execution and
-exact-head hosted acceptance remain NOT_RUN until recorded.
+desktop/mobile usability remain NOT_RUN. At the earlier checkpoint, the main CI badge referred to the legacy check.
+The remediated README uses the neutral workflow on main. External badge rendering,
+independent first-reader success and editorial acceptance require separate
+verification; consult the exact-revision review and CI receipts.
+
+## Baseline README section dispositions
+
+The baseline is the exact [README at `7bac617a`](https://github.com/UOR-Foundation/template/blob/7bac617a78a1f8cf8a855409400baa0d76dd3f7d/README.md).
+The independent review's exact-UTF-8 section fingerprints bind the following
+six dispositions. Historical content remains accessible through the root README;
+none is an active downstream prerequisite.
+
+| ID and original heading | SHA-256 | Disposition and successor destination |
+| --- | --- | --- |
+| s1 UOR Prism template | `b3fc59342ae342c0f8c726c2204452b3f142d7ca402ebfdca2547cfba38c817f` | SUPERSEDED: product-specific init/build and purpose remain at baseline; neutral README introduction and Start here replace them. |
+| s2 What you get | `75d8e2ab8d3967234136775785ebec8209ea4d19122b212a6b4bc65bae9c4770` | SUPERSEDED: technical proof and lock capabilities remain at baseline; neutral README What the template provides describes common obligations. |
+| s3 The template is a Prism application | `aa1903c82507ade831ec651a20ee6eec958663c1bd80750266d67e6b7b7e7b94` | SUPERSEDED: removed root contract checker and theorem example preserved in baseline and historical custody record; neutral architecture explains the replacement boundary. |
+| s4 Everyday commands | `4ed55294219336bf1fae81474fa9cf2ad055e1c933e5913de5d27f34be17a028` | SUPERSEDED: legacy commands remain at baseline; Start here and VERIFICATION.md supply neutral export and checks. |
+| s5 For coding agents | `8a102babdf0990d0ac11d17da03a47191b1baed0bc877fe847d2660bd12d6418` | SUPERSEDED: legacy R1–R6 and initialization guidance remain historical; root and seed AGENTS.md define distinct governance paths. |
+| s6 Repository layout | `b34bd3ac5c340305d090f07d1c24398d323f16b4159aeaeb450995e6cf175d56` | SUPERSEDED: legacy layout and contract links preserved at baseline; neutral README layout and license preserve applicable navigation and grants. |
+
+The neutral architecture and exact removed-path inventory establish why the
+legacy statements are no longer operative at the producer root. This record
+is an author-side disposition, not independent editorial acceptance. No README
+generator or formatter configuration was identified in the inspected candidate
+tree; no formatter execution is claimed. Gold remains subject to independent
+review, actual badge rendering and banner approval.
 
 ## Required qualification
 
@@ -49,7 +72,7 @@ exact-head hosted acceptance remain NOT_RUN until recorded.
 | Connected path | Actual host plugin/MCP discovery and bounded use; no implied authorization |
 | Native path | Actual qualified runtime and repository-bound required receipts where applicable |
 | Baseline CI | Correct base/head, positive and negative checks, exact producer readback, no omitted native obligations |
-| Migration | Legacy source and package integrity, accepted custody, versioned rollback |
+| Historical custody (not a Template gate) | Preserve legacy source and package evidence; consumer admission and migration remain separate |
 | Reader acceptance | Real rendering, links, first action, asset approval and editorial review |
 | Delivery | Accountable owner acceptance, exact-head admission and effective GitHub controls |
 
@@ -85,7 +108,7 @@ banner blob `238d184605bb03dd067e1d6222812b92bbd9a860` were reconstructed
 and verified locally. A local Markdown-to-HTML preview was rendered and its
 opening visually inspected in Chromium at 1280 and 390 CSS pixels. The
 actual banner was rasterized from the verified SVG for the offline preview;
-remote badges were replaced by labeled placeholders. All eight TOC links
+remote badges were replaced by labeled placeholders. All eight TOC links in that historical README revision
 resolved, the banner loaded with descriptive alt text, and neither viewport
 had page-wide horizontal overflow. Secondary banner text becomes small on
 phone widths; the actual H1 and introductory text retain the same meaning.
@@ -122,7 +145,7 @@ Added a producer-only cheap regression workflow, not a new required status
 or consumer runtime dependency. No expensive checks are dispatched by it:
 the small fixture suite is run on every producer change because it directly
 tests the seed's common assurance mechanism and has no consumer build.
-Current legacy check remains unchanged. The workflow runs candidate tests
+At that historical checkpoint the legacy check remained unchanged. The workflow runs candidate tests
 in a read-only job; independent accepted workflow/source protection and
 effective required check configuration remain admission requirements.
 
@@ -148,8 +171,8 @@ original bytes (no commit substitution context). This fixture validates the
 test mechanism, not a full upstream checkout. The actual candidate's
 18 seed blobs were independently inspected through GitHub: all regular,
 17 local Markdown links resolved inside the seed, no named producer
-authority or known producer journal/lock paths found. The new producer CI
-step must execute against the actual committed seed before admission.
+authority or known producer journal/lock paths found. At that checkpoint, the new producer CI step still needed to execute against
+the actual committed seed; later receipts document its execution.
 
 Native provider creation, external links, authentic recipient governance,
 trusted workflow ownership, actual Qortara qualification where mandatory
@@ -199,9 +222,9 @@ source/path-selection result, not a full BLAKE3 repack execution.
 The currently pinned PrismPM index still names unmerged #118, 58 files.
 
 Do not repin Prism applications to the neutral producer tree. Preserve
-the legacy technical contract and existing release provenance, and require
-an owner-accepted independently qualified technical source before changing
-canonical main's distribution role. The existing immutable-checkout
+the legacy technical contract and existing release provenance, and retain the requirement for an owner-accepted independently qualified
+technical source before any consumer repin or technical release. This is not
+a prerequisite for changing the neutral Template's distribution role. The existing immutable-checkout
 packager interface can select an explicit admitted legacy commit during
 transition; it does not itself establish release eligibility. C1 disposition,
 source admission and technical starter custody remain separate necessary
