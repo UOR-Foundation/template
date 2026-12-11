@@ -1,6 +1,6 @@
 # UOR Foundation Repository Template
 
-![UOR Foundation Repository Template: technology-neutral repository governance](docs/assets/template-banner.svg)
+![UOR Foundation Prism of Refraction banner](docs/assets/prism-of-refraction.webp)
 
 [![Neutral seed regression on main](https://github.com/UOR-Foundation/template/actions/workflows/neutral-template.yml/badge.svg?branch=main)](https://github.com/UOR-Foundation/template/actions/workflows/neutral-template.yml)
 [![License: MIT or Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](LICENSE)
