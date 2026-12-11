@@ -5,17 +5,27 @@
 [![Neutral seed regression on main](https://github.com/UOR-Foundation/template/actions/workflows/neutral-template.yml/badge.svg?branch=main)](https://github.com/UOR-Foundation/template/actions/workflows/neutral-template.yml)
 [![License: MIT or Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](LICENSE)
 
-Every Foundation project needs a reliable way to establish ownership, explain its
-purpose, protect changes and demonstrate that its work is correct. Those
-requirements should not force projects to use the same language or build system.
+**Start a Foundation repository without inheriting another project's code,
+owner identities or evidence.**
 
-This template provides a technology-neutral starting point for repository
-governance, documentation, security and verification. Projects add their own
-product code and relevant technical checks. The template repository (producer)
-maintains reusable starting files (the seed), separate from its own ownership
-and evidence records. Start by inspecting and exporting those files locally.
-See [the delivery record](https://github.com/UOR-Foundation/template/issues/121)
-for owner acceptance, admission and release status.
+New projects need clear ownership, useful documentation, security reporting
+and trustworthy checks before they can collaborate safely. Rebuilding those
+basics for every project wastes effort; copying another project's records can
+also misrepresent who is responsible for the new repository.
+
+The Template supplies technology-neutral starting files (the **seed**).
+Choose your own language, build system and product checks. The template
+repository (producer) keeps its own ownership and evidence outside the seed.
+
+**Choose your first action:**
+
+- Creating a repository? [Inspect and export the seed](#start-here).
+- Maintaining the Template? [Review the qualification and repository layout](#qualification).
+- Looking for the former product-specific starter? [Find its historical custody record](docs/legacy-starter-transfer.md).
+
+The neutral implementation was merged in [PR #122](https://github.com/UOR-Foundation/template/pull/122).
+It is not yet a versioned neutral release; see the [delivery record](https://github.com/UOR-Foundation/template/issues/121)
+for accepted decisions and outstanding release obligations.
 
 ## Contents
 
@@ -36,10 +46,11 @@ identify who must establish local authority, which checks apply and what
 evidence is needed without installing any consuming project or Qortara Logic,
 an optional governance automation tool.
 
-Use the committed seed export below rather than GitHub's whole-repository
-**Use this template** action, which can copy producer-specific authority and
-evidence. Verify the selected revision and its admission record before relying
-on it as an approved release.
+**Use the seed export below.** GitHub's **Use this template** button is enabled,
+but currently copies the whole producer repository, including its ownership
+and evidence records. It does not yet create a clean recipient root. Verify
+the selected revision and its admission record before relying on it as an
+approved release.
 
 ### Try the neutral seed locally
 
@@ -59,10 +70,13 @@ git -C "$scratch/repository" status --short
 printf 'Scratch repository: %s\n' "$scratch/repository"
 ```
 
-Success means the scratch repository contains the neutral documents and
-workflow at its root, without copied producer ownership or journal history.
-The files are uncommitted. Inspect the generated repository and follow its
-README before establishing actual owner authority and provider checks.
+**Expected result:** the command prints the scratch path and Git lists the
+uncommitted seed files (for example `?? README.md` and `?? .github/`).
+Open that directory and confirm that `README.md`, `AGENTS.md`, `GOVERNANCE.md`,
+`VERIFICATION.md` and `.github/workflows/repository-baseline.yml` are at its
+root. There should be no producer `.qortara/` journal, producer tests or nested
+`seed/` directory. This is a local starting point, not an authorized recipient.
+Follow its README to establish actual owner authority and provider checks.
 Remove the scratch directory when finished. No consumer compiler, plugin,
 MCP connection or Qortara runtime is required for this evaluation.
 
@@ -100,12 +114,17 @@ unavailable required verifier blocks the affected operation.
 
 ## Qualification
 
-The producer workflow tests root hygiene, the neutral baseline and committed
-seed export. Template qualification and release are independent of every
-consuming repository. The seed workflow does not replace a recipient's own
-required product or governance checks. The qualification badge reports the workflow on `main`, not release approval
-or effective branch protection. Verify the actual required check configuration
-and exact revision separately.
+The producer workflow checks root hygiene, the neutral baseline and the
+committed seed export. It exercises both valid and deliberately invalid
+fixtures, plus a scratch repository initialized from the seed. Template
+qualification and release are independent of every consuming repository.
+The seed workflow does not replace a recipient's own required product or
+governance checks.
+
+The [qualification workflow](.github/workflows/neutral-template.yml) and
+[verification map](VERIFICATION.md) explain what is checked. The badge reports
+workflow status on `main`, not release approval or effective branch protection.
+Verify the actual required check configuration and exact revision separately.
 
 Read the [qualification record](docs/neutral-template-qualification.md) for
 current evidence and outstanding gates. The [active campaign](https://github.com/UOR-Foundation/template/issues/121)
