@@ -7,7 +7,7 @@ and accepted repository-specific decisions establish obligations and authority.
 
 The [original owner decision](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7420116164)
 records @afflom as accountable Template owner and amendment authority, and
-@humuhumu33 for Template technical review under existing rules.
+@trinityinvestor for Template technical review under existing rules.
 The [subsequent co-owner designation](https://github.com/UOR-Foundation/template/issues/114#issuecomment-7602375953)
 records @Knapp-Kevin's stated existing co-ownership and direction to recognize
 shared repository-local amendment and delivery authority. His repository
@@ -36,9 +36,11 @@ constitute admission requirements for this repository.
 
 ## Unresolved actions
 
-The exact repository admission process, repository-local security arrangements,
-effective check-source protection and external instruction-lock reconciliation
-remain subject to the recorded owner actions in
+The recorded owner actions on the repository admission process,
+repository-local security arrangements, effective check-source protection and
+external instruction-lock reconciliation are in
 [#114](https://github.com/UOR-Foundation/template/issues/114) and
-[#121](https://github.com/UOR-Foundation/template/issues/121).
+[#121](https://github.com/UOR-Foundation/template/issues/121), both closed on
+2026-12-11. Security triage ownership and the supported-version policy are
+still NOT_ESTABLISHED; see [SECURITY.md](SECURITY.md).
 Do not infer permission from this file, a tool response or administrative access.

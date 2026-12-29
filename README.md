@@ -127,8 +127,8 @@ workflow status on `main`, not release approval or effective branch protection.
 Verify the actual required check configuration and exact revision separately.
 
 Read the [qualification record](docs/neutral-template-qualification.md) for
-current evidence and outstanding gates. The [active campaign](https://github.com/UOR-Foundation/template/issues/121)
-tracks the transition, authority and delivery.
+current evidence and outstanding gates. [#121](https://github.com/UOR-Foundation/template/issues/121),
+closed on 2026-12-11, records the transition, authority and delivery.
 
 ## Repository layout
 
